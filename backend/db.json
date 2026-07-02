@@ -1,0 +1,302 @@
+{
+  "users": [
+    {
+      "id": "admin-001",
+      "name": "Admin CariMakan",
+      "email": "admin@carimakan.test",
+      "password": "admin123",
+      "role": "admin",
+      "cart": []
+    },
+    {
+      "id": "restoran-001",
+      "name": "Restoran CariMakan",
+      "email": "restoran@carimakan.test",
+      "password": "restoran123",
+      "role": "restoran",
+      "cart": []
+    },
+    {
+      "id": "1782735673759",
+      "name": "bull",
+      "email": "bull123@gmail.com",
+      "password": "123456",
+      "role": "customer",
+      "cart": []
+    },
+    {
+      "id": "1782831128255",
+      "name": "abdur",
+      "email": "abdur123@gmail.com",
+      "password": "12345678",
+      "role": "customer",
+      "cart": []
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-428714",
+      "userId": "1782735673759",
+      "userEmail": "bull123@gmail.com",
+      "items": [
+        {
+          "idMeal": "53281",
+          "strMeal": "Algerian Kefta (Meatballs)",
+          "strMealThumb": "https://www.themealdb.com/images/media/meals/8rfd4q1764112993.jpg",
+          "quantity": 1,
+          "price": 26000
+        }
+      ],
+      "shippingDetails": {
+        "address": "antasari",
+        "phone": "081271855075",
+        "recipientName": "bull"
+      },
+      "paymentMethod": "E-Wallet",
+      "total": 38000,
+      "status": "Selesai",
+      "createdAt": "2026-06-29T12:21:43.080Z",
+      "paymentStatus": "Sudah Dibayar",
+      "statusUpdatedAt": "2026-07-01T01:50:37.218Z"
+    },
+    {
+      "id": "ORD-158394",
+      "userId": "1782831128255",
+      "userEmail": "abdur123@gmail.com",
+      "items": [
+        {
+          "idMeal": "local-1782831065760",
+          "strMeal": "Jus Mangga",
+          "strMealThumb": "https://thf.bing.com/th/id/OIP.xBpTRb_d91oNrJ34JrEjVgHaFS?w=278&h=199&c=7&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+          "quantity": 1,
+          "price": 12000
+        }
+      ],
+      "shippingDetails": {
+        "address": "njfviksd",
+        "phone": "781371327",
+        "recipientName": "abdur"
+      },
+      "paymentMethod": "E-Wallet",
+      "total": 24000,
+      "status": "Processing",
+      "createdAt": "2026-06-30T14:52:29.360Z",
+      "paymentStatus": "Belum Dibayar",
+      "statusUpdatedAt": "2026-06-30T14:52:29.360Z"
+    },
+    {
+      "id": "ORD-907356",
+      "userId": "1782831128255",
+      "userEmail": "abdur123@gmail.com",
+      "items": [
+        {
+          "idMeal": "local-1782831003109",
+          "strMeal": "Nasi Ayam Bakar",
+          "strMealThumb": "https://thf.bing.com/th/id/OIP.3imDZ13qBENkNg8wOc_JdQHaHa?w=188&h=187&c=7&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+          "quantity": 4,
+          "price": 23000
+        }
+      ],
+      "shippingDetails": {
+        "address": "antas",
+        "phone": "081271850000",
+        "recipientName": "abdur"
+      },
+      "paymentMethod": "E-Wallet",
+      "total": 104000,
+      "status": "Selesai",
+      "createdAt": "2026-06-30T15:02:30.212Z",
+      "paymentStatus": "Sudah Dibayar",
+      "statusUpdatedAt": "2026-07-01T01:55:39.060Z"
+    },
+    {
+      "id": "ORD-527643",
+      "userId": "1782735673759",
+      "userEmail": "bull123@gmail.com",
+      "items": [
+        {
+          "idMeal": "local-1782832601824",
+          "strMeal": "Nasi Uduk",
+          "strMealThumb": "https://thf.bing.com/th/id/OIP.npb6gJScsdIb8hMCfhIN9QHaE7?w=241&h=180&c=7&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+          "quantity": 1,
+          "price": 12000
+        },
+        {
+          "idMeal": "local-1782831894354",
+          "strMeal": "Jus Alpukat",
+          "strMealThumb": "https://thf.bing.com/th/id/OIP.Uvc657X7EORcAFRJ6oSmsgHaE6?w=210&h=150&c=6&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+          "quantity": 1,
+          "price": 12000
+        },
+        {
+          "idMeal": "local-1782830914124",
+          "strMeal": "Nasi Goreng",
+          "strMealThumb": "data:image/webp;base64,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",
+          "quantity": 1,
+          "price": 18000
+        }
+      ],
+      "shippingDetails": {
+        "address": "Antas",
+        "phone": "081271855075",
+        "recipientName": "bull"
+      },
+      "paymentMethod": "Bayar di Tempat (COD)",
+      "total": 54000,
+      "status": "Processing",
+      "createdAt": "2026-07-01T00:44:56.989Z",
+      "paymentStatus": "Belum Dibayar",
+      "statusUpdatedAt": "2026-07-01T00:44:56.989Z"
+    },
+    {
+      "id": "ORD-632158",
+      "userId": "1782831128255",
+      "userEmail": "abdur123@gmail.com",
+      "items": [
+        {
+          "idMeal": "local-1782832349528",
+          "strMeal": "Nasi Liwet",
+          "strMealThumb": "https://thf.bing.com/th/id/OIP.Nu8beoaZjdp3CQrimCEgdQHaEK?w=315&h=180&c=7&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+          "quantity": 2,
+          "price": 18000
+        },
+        {
+          "idMeal": "local-1782832092001",
+          "strMeal": "Jus Strawberry",
+          "strMealThumb": "https://thf.bing.com/th/id/OIP.73IGjZH4_QD6jMgr9fyUFQHaE6?w=282&h=187&c=7&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+          "quantity": 1,
+          "price": 12000
+        }
+      ],
+      "shippingDetails": {
+        "address": "Antas",
+        "phone": "082281880090",
+        "recipientName": "abdur"
+      },
+      "paymentMethod": "Transfer Bank",
+      "total": 60000,
+      "status": "Processing",
+      "createdAt": "2026-07-01T01:01:03.199Z",
+      "paymentStatus": "Belum Dibayar",
+      "statusUpdatedAt": "2026-07-01T01:01:03.199Z"
+    },
+    {
+      "id": "ORD-654848",
+      "userId": "1782831128255",
+      "userEmail": "abdur123@gmail.com",
+      "items": [
+        {
+          "idMeal": "local-1782832601824",
+          "strMeal": "Nasi Uduk",
+          "strMealThumb": "https://thf.bing.com/th/id/OIP.npb6gJScsdIb8hMCfhIN9QHaE7?w=241&h=180&c=7&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+          "quantity": 5,
+          "price": 12000
+        }
+      ],
+      "shippingDetails": {
+        "address": "antas",
+        "phone": "082281880090",
+        "recipientName": "abdur"
+      },
+      "paymentMethod": "Bayar di Tempat (COD)",
+      "total": 72000,
+      "status": "Selesai",
+      "paymentStatus": "Sudah Dibayar",
+      "statusUpdatedAt": "2026-07-01T02:10:32.517Z",
+      "createdAt": "2026-07-01T02:08:39.928Z"
+    }
+  ],
+  "customMenus": [
+    {
+      "idMeal": "local-1782832601824",
+      "strMeal": "Nasi Uduk",
+      "strCategory": "Makanan",
+      "strArea": "Indonesia",
+      "strMealThumb": "https://thf.bing.com/th/id/OIP.npb6gJScsdIb8hMCfhIN9QHaE7?w=241&h=180&c=7&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+      "strInstructions": "Menu dibuat langsung oleh admin CariMakan.",
+      "price": 12000,
+      "isCustom": true,
+      "createdAt": "2026-06-30T15:16:41.824Z"
+    },
+    {
+      "idMeal": "local-1782832349528",
+      "strMeal": "Nasi Liwet",
+      "strCategory": "Makanan",
+      "strArea": "Indonesia",
+      "strMealThumb": "https://thf.bing.com/th/id/OIP.Nu8beoaZjdp3CQrimCEgdQHaEK?w=315&h=180&c=7&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+      "strInstructions": "Menu dibuat langsung oleh admin CariMakan.",
+      "price": 18000,
+      "isCustom": true,
+      "createdAt": "2026-06-30T15:12:29.528Z",
+      "updatedAt": "2026-07-01T00:31:19.312Z"
+    },
+    {
+      "idMeal": "local-1782832188272",
+      "strMeal": "Jus Melon",
+      "strCategory": "Minuman",
+      "strArea": "Indonesia",
+      "strMealThumb": "https://thf.bing.com/th/id/OIP.d39X_33tZNTTXCZsplBF3wHaHA?w=202&h=191&c=7&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+      "strInstructions": "Menu dibuat langsung oleh admin CariMakan.",
+      "price": 12000,
+      "isCustom": true,
+      "createdAt": "2026-06-30T15:09:48.272Z",
+      "updatedAt": "2026-07-01T00:31:35.738Z"
+    },
+    {
+      "idMeal": "local-1782832092001",
+      "strMeal": "Jus Strawberry",
+      "strCategory": "Minuman",
+      "strArea": "Indonesia",
+      "strMealThumb": "https://thf.bing.com/th/id/OIP.73IGjZH4_QD6jMgr9fyUFQHaE6?w=282&h=187&c=7&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+      "strInstructions": "Menu dibuat langsung oleh admin CariMakan.",
+      "price": 12000,
+      "isCustom": true,
+      "createdAt": "2026-06-30T15:08:12.001Z",
+      "updatedAt": "2026-07-01T00:31:54.932Z"
+    },
+    {
+      "idMeal": "local-1782831894354",
+      "strMeal": "Jus Alpukat",
+      "strCategory": "Minuman",
+      "strArea": "Indonesia",
+      "strMealThumb": "https://thf.bing.com/th/id/OIP.Uvc657X7EORcAFRJ6oSmsgHaE6?w=210&h=150&c=6&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+      "strInstructions": "Menu dibuat langsung oleh admin CariMakan.",
+      "price": 12000,
+      "isCustom": true,
+      "createdAt": "2026-06-30T15:04:54.354Z"
+    },
+    {
+      "idMeal": "local-1782831065760",
+      "strMeal": "Jus Mangga",
+      "strCategory": "Minuman",
+      "strArea": "Indonesia",
+      "strMealThumb": "https://thf.bing.com/th/id/OIP.xBpTRb_d91oNrJ34JrEjVgHaFS?w=278&h=199&c=7&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+      "strInstructions": "Menu dibuat langsung oleh admin CariMakan.",
+      "price": 12000,
+      "isCustom": true,
+      "createdAt": "2026-06-30T14:51:05.760Z"
+    },
+    {
+      "idMeal": "local-1782831003109",
+      "strMeal": "Nasi Ayam Bakar",
+      "strCategory": "Makanan",
+      "strArea": "Indonesia",
+      "strMealThumb": "https://thf.bing.com/th/id/OIP.3imDZ13qBENkNg8wOc_JdQHaHa?w=188&h=187&c=7&r=0&o=7&cb=thfc1falcon3&dpr=1.1&pid=1.7&rm=3",
+      "strInstructions": "Menu dibuat langsung oleh admin CariMakan.",
+      "price": 23000,
+      "isCustom": true,
+      "createdAt": "2026-06-30T14:50:03.109Z"
+    },
+    {
+      "idMeal": "local-1782830914124",
+      "strMeal": "Nasi Goreng",
+      "strCategory": "Makanan",
+      "strArea": "Indonesia",
+      "strMealThumb": "data:image/webp;base64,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",
+      "strInstructions": "Menu dibuat langsung oleh admin CariMakan.",
+      "price": 18000,
+      "isCustom": true,
+      "createdAt": "2026-06-30T14:48:34.124Z"
+    }
+  ]
+}
